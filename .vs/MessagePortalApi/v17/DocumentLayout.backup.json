@@ -1,0 +1,149 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sudar\\source\\repos\\MessagePortalApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{84645FF5-7504-4CF7-87E3-062C04FEBBFE}|MessagePortalApi\\MessagePortalApi.csproj|c:\\users\\sudar\\source\\repos\\messageportalapi\\messageportalapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84645FF5-7504-4CF7-87E3-062C04FEBBFE}|MessagePortalApi\\MessagePortalApi.csproj|solutionrelative:messageportalapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84645FF5-7504-4CF7-87E3-062C04FEBBFE}|MessagePortalApi\\MessagePortalApi.csproj|c:\\users\\sudar\\source\\repos\\messageportalapi\\messageportalapi\\controllers\\tokengencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84645FF5-7504-4CF7-87E3-062C04FEBBFE}|MessagePortalApi\\MessagePortalApi.csproj|solutionrelative:messageportalapi\\controllers\\tokengencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84645FF5-7504-4CF7-87E3-062C04FEBBFE}|MessagePortalApi\\MessagePortalApi.csproj|c:\\users\\sudar\\source\\repos\\messageportalapi\\messageportalapi\\services\\tokengenerater.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84645FF5-7504-4CF7-87E3-062C04FEBBFE}|MessagePortalApi\\MessagePortalApi.csproj|solutionrelative:messageportalapi\\services\\tokengenerater.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84645FF5-7504-4CF7-87E3-062C04FEBBFE}|MessagePortalApi\\MessagePortalApi.csproj|c:\\users\\sudar\\source\\repos\\messageportalapi\\messageportalapi\\controllers\\registercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84645FF5-7504-4CF7-87E3-062C04FEBBFE}|MessagePortalApi\\MessagePortalApi.csproj|solutionrelative:messageportalapi\\controllers\\registercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84645FF5-7504-4CF7-87E3-062C04FEBBFE}|MessagePortalApi\\MessagePortalApi.csproj|c:\\users\\sudar\\source\\repos\\messageportalapi\\messageportalapi\\services\\otpgenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84645FF5-7504-4CF7-87E3-062C04FEBBFE}|MessagePortalApi\\MessagePortalApi.csproj|solutionrelative:messageportalapi\\services\\otpgenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84645FF5-7504-4CF7-87E3-062C04FEBBFE}|MessagePortalApi\\MessagePortalApi.csproj|c:\\users\\sudar\\source\\repos\\messageportalapi\\messageportalapi\\services\\userloginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84645FF5-7504-4CF7-87E3-062C04FEBBFE}|MessagePortalApi\\MessagePortalApi.csproj|solutionrelative:messageportalapi\\services\\userloginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84645FF5-7504-4CF7-87E3-062C04FEBBFE}|MessagePortalApi\\MessagePortalApi.csproj|c:\\users\\sudar\\source\\repos\\messageportalapi\\messageportalapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{84645FF5-7504-4CF7-87E3-062C04FEBBFE}|MessagePortalApi\\MessagePortalApi.csproj|solutionrelative:messageportalapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84645FF5-7504-4CF7-87E3-062C04FEBBFE}|MessagePortalApi\\MessagePortalApi.csproj|c:\\users\\sudar\\source\\repos\\messageportalapi\\messageportalapi\\services\\identitykeygen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84645FF5-7504-4CF7-87E3-062C04FEBBFE}|MessagePortalApi\\MessagePortalApi.csproj|solutionrelative:messageportalapi\\services\\identitykeygen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RegisterController.cs",
+              "DocumentMoniker": "C:\\Users\\sudar\\source\\repos\\MessagePortalApi\\MessagePortalApi\\Controllers\\RegisterController.cs",
+              "RelativeDocumentMoniker": "MessagePortalApi\\Controllers\\RegisterController.cs",
+              "ToolTip": "C:\\Users\\sudar\\source\\repos\\MessagePortalApi\\MessagePortalApi\\Controllers\\RegisterController.cs",
+              "RelativeToolTip": "MessagePortalApi\\Controllers\\RegisterController.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAAAFoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T18:49:27.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserloginService.cs",
+              "DocumentMoniker": "C:\\Users\\sudar\\source\\repos\\MessagePortalApi\\MessagePortalApi\\services\\UserloginService.cs",
+              "RelativeDocumentMoniker": "MessagePortalApi\\services\\UserloginService.cs",
+              "ToolTip": "C:\\Users\\sudar\\source\\repos\\MessagePortalApi\\MessagePortalApi\\services\\UserloginService.cs",
+              "RelativeToolTip": "MessagePortalApi\\services\\UserloginService.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwB0AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T17:25:07.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TokenGenerater.cs",
+              "DocumentMoniker": "C:\\Users\\sudar\\source\\repos\\MessagePortalApi\\MessagePortalApi\\services\\TokenGenerater.cs",
+              "RelativeDocumentMoniker": "MessagePortalApi\\services\\TokenGenerater.cs",
+              "ToolTip": "C:\\Users\\sudar\\source\\repos\\MessagePortalApi\\MessagePortalApi\\services\\TokenGenerater.cs",
+              "RelativeToolTip": "MessagePortalApi\\services\\TokenGenerater.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T17:24:59.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IdentityKeyGen.cs",
+              "DocumentMoniker": "C:\\Users\\sudar\\source\\repos\\MessagePortalApi\\MessagePortalApi\\services\\IdentityKeyGen.cs",
+              "RelativeDocumentMoniker": "MessagePortalApi\\services\\IdentityKeyGen.cs",
+              "ToolTip": "C:\\Users\\sudar\\source\\repos\\MessagePortalApi\\MessagePortalApi\\services\\IdentityKeyGen.cs",
+              "RelativeToolTip": "MessagePortalApi\\services\\IdentityKeyGen.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T17:24:35.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OtpgenService.cs",
+              "DocumentMoniker": "C:\\Users\\sudar\\source\\repos\\MessagePortalApi\\MessagePortalApi\\services\\OtpgenService.cs",
+              "RelativeDocumentMoniker": "MessagePortalApi\\services\\OtpgenService.cs",
+              "ToolTip": "C:\\Users\\sudar\\source\\repos\\MessagePortalApi\\MessagePortalApi\\services\\OtpgenService.cs",
+              "RelativeToolTip": "MessagePortalApi\\services\\OtpgenService.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAqwDcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T16:47:35.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sudar\\source\\repos\\MessagePortalApi\\MessagePortalApi\\Program.cs",
+              "RelativeDocumentMoniker": "MessagePortalApi\\Program.cs",
+              "ToolTip": "C:\\Users\\sudar\\source\\repos\\MessagePortalApi\\MessagePortalApi\\Program.cs",
+              "RelativeToolTip": "MessagePortalApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T16:41:53.026Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TokengenController.cs",
+              "DocumentMoniker": "C:\\Users\\sudar\\source\\repos\\MessagePortalApi\\MessagePortalApi\\Controllers\\TokengenController.cs",
+              "RelativeDocumentMoniker": "MessagePortalApi\\Controllers\\TokengenController.cs",
+              "ToolTip": "C:\\Users\\sudar\\source\\repos\\MessagePortalApi\\MessagePortalApi\\Controllers\\TokengenController.cs",
+              "RelativeToolTip": "MessagePortalApi\\Controllers\\TokengenController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAqwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T16:46:40.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\sudar\\source\\repos\\MessagePortalApi\\MessagePortalApi\\appsettings.json",
+              "RelativeDocumentMoniker": "MessagePortalApi\\appsettings.json",
+              "ToolTip": "C:\\Users\\sudar\\source\\repos\\MessagePortalApi\\MessagePortalApi\\appsettings.json",
+              "RelativeToolTip": "MessagePortalApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAADmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-13T16:44:29.638Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

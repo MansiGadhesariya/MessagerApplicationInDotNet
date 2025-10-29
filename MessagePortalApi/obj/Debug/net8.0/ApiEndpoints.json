@@ -1,0 +1,66 @@
+[
+  {
+    "ContainingType": "Webapipractice2.Controllers.OtpController",
+    "Method": "Otpgen",
+    "RelativePath": "api/Otp/otpgen",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "otpgen",
+        "Type": "Webapipractice2.Models.OtpgenInput",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Webapipractice2.Controllers.RegisterController",
+    "Method": "Registeruser",
+    "RelativePath": "api/Register/register",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "registerdata",
+        "Type": "Webapipractice2.Models.Inputregisterdata",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Webapipractice2.Controllers.TokengenController",
+    "Method": "Post",
+    "RelativePath": "api/Tokengen/GetToken",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "token",
+        "Type": "Webapipractice2.Models.Tokenreq",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Webapipractice2.Controllers.UserLoginController",
+    "Method": "Loginuser",
+    "RelativePath": "api/UserLogin/Login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "logindata",
+        "Type": "Webapipractice2.Models.LoginData",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
